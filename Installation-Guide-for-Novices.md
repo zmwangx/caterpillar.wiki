@@ -1,6 +1,6 @@
 ## Before you start
 
-- This guide was last updated on December 27, 2017. Information here is time-sensitive. If you are reading this more than one year later, please ask around before following the instructions.
+- This guide was last updated on December 28, 2017. Information here is time-sensitive. If you are reading this more than one year later, please ask around before following the instructions.
 
 - This is an opinionated guide, so I don't tell you about MacPorts or standalone Windows executable installers (well, I do, but this is all I'm going to say). These are ultimately for the better.
 
