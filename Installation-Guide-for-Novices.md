@@ -117,7 +117,7 @@ If you don't want to build Python yourself with pyenv, you may use the reputable
     sudo apt-get update
     sudo apt-get install python3.6 python3.6-venv
 
-Next you want to create a [venv](https://docs.python.org/3/library/venv.html), a Python 3.6 virtual environment, to host caterpillar. Pick a path to your like for the venv (it should be a not-yet-existent directory), and run
+Next you want to create a [venv](https://docs.python.org/3/library/venv.html), a Python 3.6 virtual environment, to host caterpillar. Pick a path to your liking for the venv (it should be a not-yet-existent directory), and run
 
     python3.6 -m venv /path/to/venv
 
